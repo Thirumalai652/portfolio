@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}About Me{% endblock %}
+
+{% block content %}
+
+<nav class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="about-section">
+    <div class="about-container">
+
+        <div class="about-img">
+            <img src="{% static 'myapp/image/OIP.jfif' %}" alt="Profile">
+        </div>
+
+        <div class="about-text">
+            <h2>About Me.</h2>
+            <p>
+                Hello! I'm a BA Economics graduate (2022-2025) skilled in analyzing economi
+                c trends and interpreting data to understand market behavior and policy impacts. I enjoy working with
+                numbers, research, and real-world problem-solving, and I aim to build a career in economics, analytics,
+                or finance.</p>
+            <br>
+            </p>
+
+        
+                <p>
+                  <h2>My skills</h2>
+                  <h3>Frond-end</h3> 
+                  <li>Html</li>
+                  <li>Css</li>
+                  <li>Bootstrap</li>
+                  <li>Java script</li>
+                  <li>React</li>
+                  <br>
+                  <h3>Back-end</h3>
+                  
+                  <li>python</li>
+                  <li>Django</li>
+                  <br>
+                  <h3>MySQL</h3>
+                  <li>Databse</li>
+                </p>
+            </h2>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

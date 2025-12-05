@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+<nav class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <ul class="nav-links">
+           <li><a href="/">Home</a></li>
+           <li><a href="/about">About</a></li>
+           <li><a href="/contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact-section">
+
+    <h2>Contact Me.</h2>
+    <p class="contact-subtitle">
+       <h4> Here are my contact details — feel free to reach out anytime!</h4>
+    </p>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+
+        <div class="info-box">
+            <h3>Email</h3>
+            <p>tm8618321@gmail.com</p> 
+        </div>
+
+        <div class="info-box">
+            <h3>Phone</h3>
+            <p>+91 9345179128</p> 
+        </div>
+
+        <div class="info-box">
+            <h3>Location</h3>
+             <p>Sivaganai, Tamil Nadu, India</p> 
+        </div>
+
+    </div>
+
+
+    {% endblock %}

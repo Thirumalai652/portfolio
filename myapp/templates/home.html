@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% load static %}
+<title>{% block title %}Home Page{% endblock %}</title>
+{% block content %}
+<body>
+    
+
+<nav class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <ul class="nav-links">
+           <li><a href="/">Home</a></li>
+           <li><a href="/about">About</a></li>
+           <li><a href="/contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<section class="hero"> 
+      <div class="hero-text">
+          <h1> <span>Thirumalai.K</span></h1>
+          <p>Web developer|Python Programmer|Designer.</p>
+      </div>
+</section>
+
+{% endblock %} 
+</body>
